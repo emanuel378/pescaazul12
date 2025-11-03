@@ -17,7 +17,7 @@ export const Login: React.FC = () => {
     try {
       await AuthService.login(data);
       // Redirecionar para a página de PERFIL após login ← MUDANÇA AQUI
-      navigate('/perfil');
+      navigate('/dashboard');
     } catch (error: any) {
       console.error('Erro no login:', error);
       

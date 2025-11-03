@@ -17,7 +17,7 @@ export const Register: React.FC = () => {
     try {
       await AuthService.register(data);
       // Redirecionar para a página de PERFIL após cadastro ← CORREÇÃO AQUI
-      navigate('/perfil');
+      navigate('/dashboard');
     } catch (error: any) {
       console.error('Erro no cadastro:', error);
       
